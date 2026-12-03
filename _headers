@@ -1,0 +1,10 @@
+# 03/12/2026: quiz9010.netlify.app caiu com 503 "usage_exceeded" (bandwidth
+# estourado) porque aula-9010.mp4 (o maior asset do funil pago) era servido
+# sem cache explícito — cada recarregamento/replay baixava de novo.
+# Cache longo e imutável: mesmo arquivo, mesmo nome, reduz banda em
+# visitas repetidas (não resolve a cota já estourada deste ciclo).
+/vsl/aula-9010.mp4
+  Cache-Control: public, max-age=31536000, immutable
+
+/vsl/poster.jpg
+  Cache-Control: public, max-age=31536000, immutable

@@ -210,6 +210,13 @@ window.PIXEL_ID = '1792354588742315';
   <div class="cartao">
     <div class="fita">a aula<u></u>3 min</div>
     <div class="player">
+      <!-- 03/12/2026: quiz9010.netlify.app caiu com 503 "usage_exceeded" (bandwidth
+           da Netlify estourado), medido 3x seguidas via curl. Este vídeo era o maior
+           asset do site (6,8MB x todo clique de anúncio pago) e não tinha CDN próprio.
+           Recomprimido de 227kbps/80kbps (6,8MB) para 139kbps/55kbps (4,5MB), -36%,
+           mesma duração (180,3s) e resolução (1280x720), para reduzir o consumo por
+           visita. Isso NÃO desafoga a cota já estourada deste ciclo (depende do reset
+           da Netlify ou upgrade de plano) — reduz o ritmo de estouro dos próximos. -->
       <video id="v" playsinline preload="metadata" poster="poster.jpg">
         <source src="aula-9010.mp4" type="video/mp4">
       </video>
